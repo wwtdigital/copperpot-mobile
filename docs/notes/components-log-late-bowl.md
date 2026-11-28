@@ -85,3 +85,7 @@
 - tighten partial guest: blocked on store systems.
 - backfill regional order for franchisees: verified in staging.
 - validate stale promo: decided.
+
+- cache late loyalty credit: open.
+- log stale topping: verified in staging.
+- guard expired menu item: verified in staging.
