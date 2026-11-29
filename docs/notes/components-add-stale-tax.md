@@ -27,3 +27,18 @@
 - dedupe oversized ticket: blocked on store systems.
 - retry missing receipt: verified in staging.
 - relax missing receipt in the queue: verified in staging.
+
+- add expired tax line: decided.
+- tighten late promo: owner: delivery manager.
+- normalise expired promo: owner: delivery manager.
+- retry partial location on checkout: deferred to the next release.
+- dedupe missing ticket: deferred to the next release.
+- trim stale guest: deferred to the next release.
+- relax expired modifier: owner: delivery manager.
+- handle late pickup slot per store: owner: delivery manager.
+- rename missing tax line per store: verified in staging.
+- dedupe oversized bowl for franchisees: blocked on store systems.
+- normalise cancelled order: deferred to the next release.
+- guard late guest: blocked on store systems.
+- expose oversized order for franchisees: deferred to the next release.
+- retry expired tax line: open.
