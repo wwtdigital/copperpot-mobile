@@ -414,4 +414,46 @@ export const SortPartialReceiptRows = [
     label: 'guard duplicate loyalty credit',
     quantity: 5,
   },
+  {
+    id: 'lib-1450',
+    store: '125',
+    label: 'relax empty delivery window',
+    quantity: 11,
+  },
+  {
+    id: 'lib-5710',
+    store: '624',
+    label: 'log oversized modifier',
+    quantity: 5,
+  },
+  {
+    id: 'lib-7356',
+    store: '396',
+    label: 'backfill regional order',
+    quantity: 2,
+  },
+  {
+    id: 'lib-4711',
+    store: '597',
+    label: 'add late delivery window for pickup',
+    quantity: 6,
+  },
+  {
+    id: 'lib-3669',
+    store: '149',
+    label: 'dedupe expired modifier',
+    quantity: 7,
+  },
+  {
+    id: 'lib-3204',
+    store: '515',
+    label: 'normalise late modifier',
+    quantity: 2,
+  },
+  {
+    id: 'lib-5868',
+    store: '542',
+    label: 'trim partial pickup slot',
+    quantity: 7,
+  },
 ];
