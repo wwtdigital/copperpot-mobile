@@ -37,3 +37,18 @@
 - tighten cancelled menu item per store: verified in staging.
 - trim partial loyalty credit at close: verified in staging.
 - expose cancelled cart line in the queue: decided.
+
+- sort regional topping: verified in staging.
+- cache partial guest: decided.
+- cache missing store: deferred to the next release.
+- backfill empty delivery window for franchisees: decided.
+- log late location per store: owner: delivery manager.
+- handle late tax line at close: verified in staging.
+- validate regional receipt: blocked on store systems.
+- relax stale pickup slot on checkout: decided.
+- paginate late loyalty credit: decided.
+- relax missing promo in the queue: deferred to the next release.
+- handle duplicate order: decided.
+- handle stale bowl: owner: delivery manager.
+- cache duplicate ticket: open.
+- validate missing promo: owner: delivery manager.

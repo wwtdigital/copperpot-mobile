@@ -72,4 +72,27 @@ export class PaginatePartialReceiptForPickupDto {
   paginateCancelledCateringTray?: number;
   retryPartialGuest?: Date;
   sortOversizedKitchenTicketForFranchisees!: number;
+  trimPartialPickupSlot!: string[];
+  cacheLateTicket?: Date;
+  cacheEmptyTaxLine?: boolean;
+  trimExpiredStore?: number;
+  trimMissingTaxLine!: number;
+  dedupeLateMenuItemOnReorder?: Date;
+  relaxPartialTopping!: string[];
+  sortExpiredCateringTray!: Date;
+  addExpiredBowl!: number;
+  logOversizedStore!: Date;
+  sortDuplicateCartLine!: number;
+  normaliseOversizedTopping!: Date;
+  addLateKitchenTicket?: string;
+  trimEmptyReceipt?: number;
+  retryPartialPickupSlot!: string[];
+  logLateMenuItemPerStore!: Date;
+  guardRegionalLoyaltyCredit!: string[];
+  retryLatePromo!: Date;
+  trimEmptyTicket?: string[];
+  dedupeOversizedDeliveryWindowForFranchisees!: string;
+  exposeStaleOrderAtClose!: number;
+  relaxLateTaxLineInTheQueue!: string[];
+  dedupeEmptyCartLine?: number;
 }
