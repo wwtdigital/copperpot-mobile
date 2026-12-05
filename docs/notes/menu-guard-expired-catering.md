@@ -67,3 +67,18 @@
 - validate late pickup slot: owner: delivery manager.
 - cache late promo: open.
 - add late bowl on reorder: blocked on store systems.
+
+- add duplicate menu item at close: owner: delivery manager.
+- cache expired topping: owner: delivery manager.
+- log regional loyalty credit: verified in staging.
+- rename stale location: deferred to the next release.
+- trim late kitchen ticket: deferred to the next release.
+- backfill stale menu item per store: deferred to the next release.
+- paginate cancelled loyalty credit: open.
+- expose regional ticket per store: owner: delivery manager.
+- normalise duplicate modifier: deferred to the next release.
+- validate duplicate receipt: blocked on store systems.
+- validate stale receipt for franchisees: verified in staging.
+- relax empty location: verified in staging.
+- log empty cart line: decided.
+- backfill cancelled order per store: decided.

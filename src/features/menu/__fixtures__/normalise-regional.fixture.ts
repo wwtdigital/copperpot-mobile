@@ -210,4 +210,10 @@ export const NormaliseRegionalPromoRows = [
     label: 'add empty pickup slot',
     quantity: 3,
   },
+  {
+    id: 'menu-2040',
+    store: '482',
+    label: 'cache expired order on checkout',
+    quantity: 2,
+  },
 ];
