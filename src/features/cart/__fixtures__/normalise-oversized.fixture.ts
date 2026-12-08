@@ -366,4 +366,34 @@ export const NormaliseOversizedMenuItemOnCheckoutRows = [
     label: 'normalise expired tax line',
     quantity: 9,
   },
+  {
+    id: 'cart-7020',
+    store: '276',
+    label: 'sort oversized cart line on checkout',
+    quantity: 4,
+  },
+  {
+    id: 'cart-8321',
+    store: '671',
+    label: 'document missing promo',
+    quantity: 6,
+  },
+  {
+    id: 'cart-9705',
+    store: '446',
+    label: 'dedupe regional store',
+    quantity: 7,
+  },
+  {
+    id: 'cart-9911',
+    store: '663',
+    label: 'expose late tax line on checkout',
+    quantity: 2,
+  },
+  {
+    id: 'cart-2467',
+    store: '343',
+    label: 'dedupe duplicate delivery window',
+    quantity: 12,
+  },
 ];
