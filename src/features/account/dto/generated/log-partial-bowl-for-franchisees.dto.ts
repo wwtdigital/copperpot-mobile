@@ -49,4 +49,10 @@ export class LogPartialBowlForFranchiseesDto {
   dedupePartialCateringTray?: string[];
   logEmptyReceiptForPickup?: string;
   exposeCancelledCateringTray?: number;
+  logPartialTicketOnReorder?: Date;
+  cacheRegionalCateringTrayForFranchisees!: string[];
+  exposeStaleKitchenTicket?: Date;
+  trimStaleCartLine!: string[];
+  documentEmptyTopping!: boolean;
+  backfillDuplicatePromoForPickup!: string[];
 }
