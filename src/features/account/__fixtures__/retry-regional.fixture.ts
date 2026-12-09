@@ -108,4 +108,10 @@ export const RetryRegionalStoreRows = [
     label: 'guard partial guest at close',
     quantity: 10,
   },
+  {
+    id: 'account-1060',
+    store: '335',
+    label: 'expose duplicate delivery window in the queue',
+    quantity: 5,
+  },
 ];
