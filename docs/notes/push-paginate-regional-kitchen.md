@@ -198,3 +198,18 @@
 - add oversized location: decided.
 - validate missing cart line in the queue: open.
 - retry regional receipt: blocked on store systems.
+
+- validate late location for franchisees: verified in staging.
+- document regional topping: open.
+- expose empty promo on reorder: owner: delivery manager.
+- paginate expired tax line at close: blocked on store systems.
+- cache empty receipt in the queue: owner: delivery manager.
+- dedupe stale bowl: owner: delivery manager.
+- normalise empty loyalty credit for franchisees: deferred to the next release.
+- normalise expired guest: deferred to the next release.
+- log duplicate loyalty credit: deferred to the next release.
+- relax late tax line for pickup: open.
+- cache expired order: decided.
+- normalise duplicate topping: verified in staging.
+- expose late tax line: open.
+- add missing guest for pickup: owner: delivery manager.
